@@ -2,7 +2,7 @@
 
 Before you can create content, you need to know the different fields required to create new content. These are the minimum required fields to create new GO content:
 
-## Create (POST)
+## Create (POST wp-json/wp/v2/go)
 * **status**: A named status for the object. One of: _publish, future, draft, pending, private_
 * **title**: The title for the object.
 * **content**: The content for the object.
@@ -14,3 +14,14 @@ Before you can create content, you need to know the different fields required to
 * **go-categories**: The terms assigned to the object in the category taxonomy.
 * **go-tags**: The terms assigned to the object in the tag taxonomy.
 * **go-locations**: The terms assigned to the object in the location taxonomy.
+
+## Read (GET wp-json/wp/v2/posts/id)
+* **id**: Unique identifier for the object.
+
+## Update (POST wp-json/wp/v2/posts/id)
+* **id**: Unique identifier for the object.
+... and same fields from "Create"
+
+## Delete 
+* **id**: Unique identifier for the object.
+* **force**: Whether to bypass trash and force deletion (passed as _"?force=true"_).
