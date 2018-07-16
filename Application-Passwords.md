@@ -1,4 +1,4 @@
-# Application Passwords
+# Setup
 With Application Passwords you are able to authenticate a user without providing that user’s password directly, instead you will use a base64 encoded string of their username and a new application password.
 
 ### CREATING A NEW APPLICATION PASSWORD
