@@ -2,20 +2,58 @@
 
 When you have setup your Application Password, you need to know the different fields required to CRUD data from GO. 
 
-_The listed fields af both WP-required and required by GO itself. _
+_The listed fields af both WP-required and required by GO itself._
 
 ## Create (POST wp-json/wp/v2/go)
-* **status**: A named status for the object. One of: _publish, future, draft, pending, private_
-* **title**: The title for the object.
-* **content**: The content for the object.
-* **author**: The ID for the author of the object.
+* **status**: A named status for the object **(required)**. One of: _publish, future, draft, pending, private_
+* **title**: The title for the object **(required)**.
+* **content**: The content for the object **(required)**.
+* **author**: The ID for the author of the object **(required)**.
 * **excerpt**: The excerpt for the object.
 * **featured_media**: The ID of the featured media for the object.
 * **comment_status**: Whether or not comments are open on the object. One of: open, closed
-* **meta**: Meta fields.
-* **go-categories**: The terms assigned to the object in the category taxonomy.
-* **go-tags**: The terms assigned to the object in the tag taxonomy.
-* **go-locations**: The terms assigned to the object in the location taxonomy.
+* **go-categories**: The term ID's assigned to the object in the category taxonomy.
+* **go-tags**: The term ID's assigned to the object in the tag taxonomy.
+* **go-locations**: The term ID assigned to the object in the location taxonomy.
+
+**meta**: Meta fields:
+* **_directory_id**: 1 (default) **(required)**
+* **_listing_created**: 1 (default) **(required)**
+* **_order_date**: Intergers of date **(required)**
+* **_listing_status**: active (default) **(required)**
+* **_attached_image**: ID's of image uploaded to GO
+* **_attached_image_as_logo**: ID of image uploaded to GO as logo
+* **_thumbnail_id**: ID of image uploaded to GO as logo
+* **_contact_email**: Default contact email
+* **_location_id**: The term ID assigned to the object in the location taxonomy.
+* **_address_line_1**: Contact address
+* **_address_line_2**: Contact address
+* **_zip_or_postal_index**: Contact address
+* **_content_field_10**: Contact name
+* **_content_field_8**: Contact email
+* **_content_field_6**: Contact telephone
+* **_content_field_11**: Contact mobil telephone
+* **_content_field_9**: Contact fax
+* **_content_field_7**: Contact website (**serialized data**: 'url' => 'http://example.org', 'text' => 'My website')
+* **_content_field_35**: Other contact website (**serialized data**: 'url' => 'http://example.org', 'text' => 'My website')
+* **_content_field_25**: Contact Facebook (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Facebook')
+* **_content_field_28**: Contact Google+ (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Google+')
+* **_content_field_26**: Contact Twitter (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Twitter')
+* **_content_field_27**: Contact LinkedIn (**serialized data**: 'url' => 'http://example.org', 'text' => 'My LinkedIn')
+* **_content_field_28**: Contact Google+ (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Google+')
+* **_content_field_29**: Contact Instagram (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Instagram')
+* **_content_field_29**: Contact Instagram (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Instagram')
+* **_content_field_30**: Contact Skype (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Skype')
+* **_content_field_31**: Contact YouTube (**serialized data**: 'url' => 'http://example.org', 'text' => 'My YouTube')
+* **_content_field_32**: Contact Vimeo (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Vimeo')
+* **_content_field_34**: Contact custom video link (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Video')
+
+
+
+
+
+
+
 
 ## Read (GET wp-json/wp/v2/posts/id)
 * **id**: Unique identifier for the object.
