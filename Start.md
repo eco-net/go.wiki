@@ -1,11 +1,15 @@
 # Getting started with GO API
 
-Before you can du anything with the GO API, you have to decide which method you want to use to authenticate your application when accessing GO. Each setup depends on your personal preferences. GO has the following authentication methods available:
+Before you can du anything with the GO API, you have to authenticate your application when accessing GO. Each setup depends on your personal preferences and devloper experience. 
 
-**Setup**
-* [Application Passwords (ACTIVE)](https://github.com/eco-net/go/wiki/Application-Passwords-(ACTIVE))
-* [JSON Web Tokens (NOT ACTIVE!)](https://github.com/eco-net/go/wiki/JSON-Web-Tokens-(INACTIVE))
+For this wiki we focus on PHP using Application Passwords as the easiest method of authentication. 
 
-**Usage**
+**SETUP**
 
-[CRUD on GO](https://github.com/eco-net/go/wiki/CRUD)
+[Application Passwords](https://github.com/eco-net/go/wiki/Application-Passwords)
+
+
+
+**USAGE**
+
+[GO Crud Rest API](https://github.com/eco-net/go/wiki/CRUD)
