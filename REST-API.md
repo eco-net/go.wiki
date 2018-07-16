@@ -1,4 +1,4 @@
-# Creating content
+# CRUD
 
 When you have setup your Application Password, you need to know the different fields required to CRUD data to and from GO. 
 
