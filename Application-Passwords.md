@@ -8,7 +8,7 @@ With Application Passwords you are able to authenticate a user without providing
 
 3. Be sure to keep this password somewhere safe, as it will not be given to you again. If you lose this password, it cannot be obtained again. In that case, make a new [APP PASS REQUEST](https://grontoverblik.dk/kontakt/).
 
-## TESTING AN APPLICATION PASSWORD
+### TESTING AN APPLICATION PASSWORD
 ### WORDPRESS REST API
 This test uses the technologies listed below, but you can use any REST API request.
 
