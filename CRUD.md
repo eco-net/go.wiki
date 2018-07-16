@@ -1,6 +1,8 @@
 # Creating content
 
-Before you can create content, you need to know the different fields required to create new content. These are the minimum required fields to create new GO content:
+When you have setup your Application Password, you need to know the different fields required to CRUD data from GO. 
+
+_The listed fields af both WP-required and required by GO itself. _
 
 ## Create (POST wp-json/wp/v2/go)
 * **status**: A named status for the object. One of: _publish, future, draft, pending, private_
