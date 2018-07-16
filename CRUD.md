@@ -60,6 +60,7 @@ _The listed fields af both WP-required and required by GO itself._
 
 ## Update (POST wp-json/wp/v2/posts/id)
 * **id**: Unique identifier for the object.
+
 ... and same fields from "Create"
 
 ## Delete 
