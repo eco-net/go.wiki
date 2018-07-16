@@ -26,9 +26,9 @@ _The listed fields af both WP-required and required by GO itself._
 * **_thumbnail_id**: ID of image uploaded to GO as logo
 * **_contact_email**: Default contact email
 * **_location_id**: The term ID assigned to the object in the location taxonomy.
-* **_address_line_1**: Contact address
-* **_address_line_2**: Contact address
-* **_zip_or_postal_index**: Contact address
+* **_address_line_1**: Contact address 1
+* **_address_line_2**: Contact address 2 (optional)
+* **_zip_or_postal_index**: Contact zipcode
 * **_content_field_10**: Contact name
 * **_content_field_8**: Contact email
 * **_content_field_6**: Contact telephone
