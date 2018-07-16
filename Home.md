@@ -10,4 +10,4 @@ Beyond WP's API, GO makes use of specific plugins to make the directories on the
 
 **TO GET YOU STARTED DEVELOPING WITH GO API!**
 
-# [START](https://github.com/eco-net/go/wiki/Start)
+# [START](https://github.com/eco-net/go/wiki/START)
