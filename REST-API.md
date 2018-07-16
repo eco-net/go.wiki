@@ -1,6 +1,6 @@
 # Creating content
 
-When you have setup your Application Password, you need to know the different fields required to CRUD data from GO. 
+When you have setup your Application Password, you need to know the different fields required to CRUD data to and from GO. 
 
 _The listed fields af both WP-required and required by GO itself._
 
