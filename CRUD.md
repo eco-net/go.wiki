@@ -2,6 +2,7 @@
 
 Before you can create content, you need to know the different fields required to create new content. These are the minimum required fields to create new GO content:
 
+## Create (POST)
 * **status**: A named status for the object. One of: publish, future, draft, pending, private
 * **title**: The title for the object.
 * **content**: The content for the object.
