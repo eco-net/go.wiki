@@ -8,4 +8,4 @@ The core of "GO" is built on WP (WordPress), where as a lot of WP's API's can be
 
 Beyond WP's API, GO makes use of specific plugins to make the directories on the website. That is what this wiki is for, to better get you started developing with GO.
 
-Start here: [Setup](https://github.com/eco-net/go/wiki/Setup)
+Start here: [START](https://github.com/eco-net/go/wiki/Start)
