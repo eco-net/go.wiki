@@ -12,4 +12,4 @@ For this wiki we focus on PHP using API KEYS as the easiest method of authentica
 
 **USAGE**
 
-[GO Crud Rest API](https://github.com/eco-net/go/wiki/REST-API)
+[REST API](https://github.com/eco-net/go/wiki/REST-API)
