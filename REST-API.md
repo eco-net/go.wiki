@@ -55,14 +55,14 @@ _The listed fields af both WP-required and required by GO itself._
 
 
 
-## Read (GET wp-json/wp/v2/posts/id)
+## Read (GET wp-json/wp/v2/go/id)
 * **id**: Unique identifier for the object.
 
-## Update (POST wp-json/wp/v2/posts/id)
+## Update (POST wp-json/wp/v2/go/id)
 * **id**: Unique identifier for the object.
 
 ... and same fields from "Create"
 
-## Delete 
+## Delete (DELETE wp-json/wp/v2/go/id)
 * **id**: Unique identifier for the object.
 * **force**: Whether to bypass trash and force deletion (passed as _"?force=true"_).
