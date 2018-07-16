@@ -2,8 +2,7 @@ Using the REST API to upload a file to WordPress is quite simple. All you need i
 
 There are two ways of sending a file. The first method simply sends the file in the body of the request. The following PHP script shows the basic principle:
 
-<?php
-
+<pre>
 $file = file_get_contents( 'test.jpg' );
 $url = 'http://example.com/wp-json/wp/v2/media/';
 $ch = curl_init();
@@ -20,7 +19,7 @@ curl_setopt( $ch, CURLOPT_HTTPHEADER, [
 $result = curl_exec( $ch );
 curl_close( $ch );
 print_r( json_decode( $result ) );
-
+</pre>
 
 This would send the file test.jpg using CURL and create a new attachment.
 
