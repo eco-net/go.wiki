@@ -1,0 +1,15 @@
+# Creating content
+
+Before you can create content, you need to know the different fields required to create new content. These are the minimum required fields to create new GO content:
+
+* **status**: A named status for the object. One of: publish, future, draft, pending, private
+* **title**: The title for the object.
+* **content**: The content for the object.
+* **author**: The ID for the author of the object.
+* **excerpt**: The excerpt for the object.
+* **featured_media**: The ID of the featured media for the object.
+* **comment_status**: Whether or not comments are open on the object. One of: open, closed
+* **meta**: Meta fields.
+* **go-categories**: The terms assigned to the object in the category taxonomy.
+* **go-tags**: The terms assigned to the object in the tag taxonomy.
+* **go-locations**: The terms assigned to the object in the location taxonomy.
