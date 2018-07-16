@@ -10,6 +10,7 @@ With Application Passwords you are able to authenticate a user without providing
 
 ### TESTING AN APPLICATION PASSWORD
 **WORDPRESS REST API**
+
 This test uses the technologies listed below, but you can use any REST API request.
 
 * WordPress REST API
