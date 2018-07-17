@@ -2,7 +2,7 @@
 
 Before you can du anything with the GO API, you have to authenticate your application when accessing GO. Each setup depends on your personal preferences and devloper experience. 
 
-For this wiki we focus on PHP using API KEYS as the easiest method of authentication. 
+For this wiki we focus on API keys as the easiest method of authentication. 
 
 **SETUP**
 
