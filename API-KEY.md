@@ -2,9 +2,10 @@
 With API keys you are able to authenticate a user without providing that user’s password directly, instead you will use a base64 encoded string of their username and a new API key. Therefore, you need a user on GO with the required permissions to create content.
 
 ### CREATING A NEW API KEY
-1. Make a request on our website, and we will provide you with an API key. Contact us here [API KEY REQUEST](https://grontoverblik.dk/kontakt/)
 
-2. Use the requested API key you recieve from us in your application.
+1. Create a user on our [website here](https://grontoverblik.dk/ny-bruger/), if you don't have one already. This will provide you with a username and password.
+
+2. Make a request on our website, and we will provide you with an API key. Contact us here [API KEY REQUEST](https://grontoverblik.dk/kontakt/). Use the requested API key you recieve from us in your application.
 
 3. Be sure to keep this API key somewhere safe, as it will not be given to you again. If you lose this API key, it cannot be obtained again. In that case, make a new [API KEY REQUEST](https://grontoverblik.dk/kontakt/).
 
