@@ -17,6 +17,7 @@ _The listed fields af both WP-required and required by GO itself._
 * **go-locations**: The term ID assigned to the object in the location taxonomy.
 
 **Meta fields:**
+* **_listings_level**: ID of GO section
 * **_contact_email**: Default contact email (optional)
 * **_location_id**: The term ID assigned to the object in the location taxonomy.
 * **_address_line_1**: Contact address 1
