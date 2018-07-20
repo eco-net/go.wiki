@@ -16,18 +16,11 @@ _The listed fields af both WP-required and required by GO itself._
 * **go-tags**: The term ID's assigned to the object in the tag taxonomy.
 * **go-locations**: The term ID assigned to the object in the location taxonomy.
 
-**meta**: Meta fields:
-* **_directory_id**: 1 (default) **(required)**
-* **_listing_created**: 1 (default) **(required)**
-* **_order_date**: Intergers of date **(required)**
-* **_listing_status**: active (default) **(required)**
-* **_attached_image**: ID's of image uploaded to GO
-* **_attached_image_as_logo**: ID of image uploaded to GO as logo
-* **_thumbnail_id**: ID of image uploaded to GO as logo
-* **_contact_email**: Default contact email
+**Meta fields:**
+* **_contact_email**: Default contact email (optional)
 * **_location_id**: The term ID assigned to the object in the location taxonomy.
 * **_address_line_1**: Contact address 1
-* **_address_line_2**: Contact address 2 (optional)
+* **_address_line_2**: Contact address 2 
 * **_zip_or_postal_index**: Contact zipcode
 * **_content_field_10**: Contact name
 * **_content_field_8**: Contact email
@@ -47,6 +40,11 @@ _The listed fields af both WP-required and required by GO itself._
 * **_content_field_31**: Contact YouTube (**serialized data**: 'url' => 'http://example.org', 'text' => 'My YouTube')
 * **_content_field_32**: Contact Vimeo (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Vimeo')
 * **_content_field_34**: Contact custom video link (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Video')
+
+**Media meta fields:**
+* **_attached_image**: ID's of image uploaded to GO (optional)
+* **_attached_image_as_logo**: ID of image uploaded to GO as logo (optional)
+* **_thumbnail_id**: ID of image uploaded to GO as logo (optional)
 
 
 
