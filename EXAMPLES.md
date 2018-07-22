@@ -11,12 +11,12 @@ $(document).ready(function(){
     var api_url = "https://grontoverblik.dk/wp-json/wp/v2/go/";
 
     var auth = {
-        user: "thom855j",
-        pass: "rY04 mUbF t5iy uIHl eo2t veuI"
+        user: "valid user/email",
+        pass: "valid API"
     }
 
     var website = {
-    	url: "https://websupport.dk",
+    	url: "http://example.com",
     	text: "My website"
     }
 
@@ -28,11 +28,11 @@ $(document).ready(function(){
         "meta": { 
         	"_listings_level": 1,
         	"_location_id": 282,
-        	"_address_line_1": "Schacksgade 33",
+        	"_address_line_1": "Road 123",
         	"_zip_or_postal_index": 5000,
-        	"_content_field_10": "Thomas Elvin",
+        	"_content_field_10": "John Doe",
         	"_content_field_11": "24 40 57 56",
-        	"_content_field_8": "thomas.e.s.l@gmail.com",
+        	"_content_field_8": "mail@mail.com",
         	"_content_field_7": website,
         }
     }
