@@ -13,4 +13,4 @@ Use the following taxonomies when creating new content on GO. The ID is required
 [https://grontoverblik.dk/wp-json/wp/v2/go-locations](https://grontoverblik.dk/wp-json/wp/v2/go-locations)
 
 
-NB: To show more results, use the parameter "?per_page=1" etc.
+**NB: To show more results, use the parameter "?per_page=1" etc.**
