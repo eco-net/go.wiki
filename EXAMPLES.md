@@ -40,8 +40,6 @@ $(document).ready(function(){
    console.log(new_data);
 
 
-    $("button").click(function(){
-
       $.ajax
       ({
         type: "POST",
@@ -60,10 +58,8 @@ $(document).ready(function(){
         }
       });
 
-    });
-
 });
+
 </script>
 
-<button>Create new GO content</button>
 </pre>
