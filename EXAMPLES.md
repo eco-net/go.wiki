@@ -65,6 +65,5 @@ $(document).ready(function(){
 });
 </script>
 
-
 <button>Create new GO content</button>
 </pre>
