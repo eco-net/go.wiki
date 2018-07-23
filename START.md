@@ -1,4 +1,4 @@
-# Getting started with GO API
+### Getting started with GO API
 
 Before you can du anything with the GO API, you have to authenticate your application when accessing GO. Each setup depends on your personal preferences and devloper experience. 
 
