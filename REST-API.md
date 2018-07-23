@@ -31,14 +31,14 @@ _The listed fields af both WP-required and required by GO itself._
 * **_content_field_7** _(website url)_: Contact website (**serialized data**: 'url' => 'http://example.org', 'text' => 'My website')
 * **_content_field_35** _(website url)_: Other contact website (**serialized data**: 'url' => 'http://example.org', 'text' => 'My website')
 
-Event meta:
+**Event meta:**
 * **_content_field_13** _(Date-Time)_: Start date
 * **_content_field_24** _(Date-Time)_: End date
 * **_content_field_33** _(text string)_: Time
 * **_content_field_22** _(textarea string)_: Organizers
 * **_content_field_36**  _(text string)_: Pricce
 
-Publication meta:
+**Publication meta:**
 * **_content_field_14** _(text string)_: ISBN/ISSN nr.
 * **_content_field_16** _(text string)_: Author of publication
 * **_content_field_15** _(text string)_: Language
