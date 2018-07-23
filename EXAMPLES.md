@@ -64,8 +64,6 @@ $(document).ready(function(){
 
 </pre>
 
-
-***
 ## Upload Files
 
 Using the REST API to upload a file to WordPress is quite simple. All you need is to send the file in a POST-Request to the wp/v2/media route.
