@@ -12,14 +12,14 @@ _The listed fields af both WP-required and required by GO itself._
 * **excerpt**: The excerpt for the object.
 * **featured_media**: The ID of the featured media for the object.
 * **comment_status**: Whether or not comments are open on the object. One of: open, closed
-* **go-categories**: The term ID's assigned to the object in the category taxonomy. [See taxonomies](https://github.com/eco-net/go/wiki/Taxonomies)
-* **go-tags**: The term ID's assigned to the object in the tag taxonomy. [See taxonomies](https://github.com/eco-net/go/wiki/Taxonomies)
-* **go-locations**: The term ID assigned to the object in the location taxonomy. [See taxonomies](https://github.com/eco-net/go/wiki/Taxonomies)
+* **go-categories**: The term ID's assigned to the object in the category taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc). **(REQUIRED)**
+* **go-tags**: The term ID's assigned to the object in the tag taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
+* **go-locations**: The term ID assigned to the object in the location taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
 
 **Meta fields:**
-* **_listings_level**: ID of GO section [See taxonomies](https://github.com/eco-net/go/wiki/Taxonomies)
+* **_listings_level**: ID of GO section, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
 * **_contact_email**: Default contact email (optional)
-* **_location_id**: The term ID assigned to the object in the location taxonomy. [See taxonomies](https://github.com/eco-net/go/wiki/Taxonomies)
+* **_location_id**: The term ID assigned to the object in the location taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
 * **_address_line_1**: Contact address 1
 * **_address_line_2**: Contact address 2 
 * **_zip_or_postal_index**: Contact zipcode
