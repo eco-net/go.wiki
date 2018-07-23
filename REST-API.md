@@ -5,45 +5,52 @@ When you have setup your API key, you need to know the different fields required
 _The listed fields af both WP-required and required by GO itself._
 
 ## Create (POST wp-json/wp/v2/go)
-* **status**: A named status for the object **(required)**. One of: _publish, future, draft, pending, private_
-* **title**: The title for the object **(required)**.
-* **content**: The content for the object **(required)**.
-* **author**: The ID for the author of the object **(if no ID i given, auth is used instead)**.
-* **excerpt**: The excerpt for the object.
-* **featured_media**: The ID of the featured media for the object.
-* **comment_status**: Whether or not comments are open on the object. One of: open, closed
-* **go-categories**: The term ID's array assigned to the object in the category taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc). **(REQUIRED)**
-* **go-tags**: The term ID's array assigned to the object in the tag taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
-* **go-locations**: The term ID's array assigned to the object in the location taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
+* **status** _(text string)_: A named status for the object **(required)**. One of: _"publish", "future", "draft", "pending", "private"_
+* **title** _(text string)_: The title for the object **(required)**.
+* **content** _(textarea string)_: The content for the object **(required)**.
+* **author** _(integer number)_: The ID for the author of the object **(if no ID i given, auth is used instead)**.
+* **excerpt** _(textare string)_: The excerpt for the object.
+* **featured_media** _(integer number)_: The ID of the featured media for the object.
+* **comment_status** _(text string)_: Whether or not comments are open on the object. One of: _"open", "closed"_
+* **go-categories** _(array integer number)_: The term ID's array assigned to the object in the category taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc). **(REQUIRED)**
+* **go-tags** _(array integer number)_: The term ID's array assigned to the object in the tag taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
+* **go-locations** _(array integer number)_: The term ID's array assigned to the object in the location taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
 
-**Meta fields:**
-* **_listings_level**: ID of GO section, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
-* **_contact_email**: Default contact email (optional)
-* **_location_id**: The term ID assigned to the object in the location taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
-* **_address_line_1**: Contact address 1
-* **_address_line_2**: Contact address 2 
-* **_zip_or_postal_index**: Contact zipcode
-* **_content_field_10**: Contact name
-* **_content_field_8**: Contact email
-* **_content_field_6**: Contact telephone
-* **_content_field_11**: Contact mobil telephone
-* **_content_field_9**: Contact fax
-* **_content_field_7**: Contact website (**serialized data**: 'url' => 'http://example.org', 'text' => 'My website')
-* **_content_field_35**: Other contact website (**serialized data**: 'url' => 'http://example.org', 'text' => 'My website')
-* **_content_field_25**: Contact Facebook (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Facebook')
-* **_content_field_28**: Contact Google+ (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Google+')
-* **_content_field_26**: Contact Twitter (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Twitter')
-* **_content_field_27**: Contact LinkedIn (**serialized data**: 'url' => 'http://example.org', 'text' => 'My LinkedIn')
-* **_content_field_29**: Contact Instagram (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Instagram')
-* **_content_field_30**: Contact Skype (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Skype')
-* **_content_field_31**: Contact YouTube (**serialized data**: 'url' => 'http://example.org', 'text' => 'My YouTube')
-* **_content_field_32**: Contact Vimeo (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Vimeo')
-* **_content_field_34**: Contact custom video link (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Video')
+### Meta fields:
+* **_listings_level** _(integer number)_: ID of GO section, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
+* **_contact_email** _(text string)_: Default contact email (optional)
+* **_location_id** _(integer number)_: The term ID assigned to the object in the location taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
+* **_address_line_1** _(text string)_: Contact address 1
+* **_address_line_2** _(text string)_: Contact address 2 
+* **_zip_or_postal_index** _(text string)_: Contact zipcode
+* **_content_field_10** _(text string)_: Contact name
+* **_content_field_8** _(email)_: Contact email
+* **_content_field_6** _(text string)_: Contact telephone
+* **_content_field_11** _(text string)_: Contact mobil telephone
+* **_content_field_9** _(text string)_: Contact fax
+* **_content_field_7** _(website url)_: Contact website (**serialized data**: 'url' => 'http://example.org', 'text' => 'My website')
+* **_content_field_35** _(website url)_: Other contact website (**serialized data**: 'url' => 'http://example.org', 'text' => 'My website')
 
-**Media meta fields:**
-* **_attached_image**: ID's of image uploaded to GO (optional)
-* **_attached_image_as_logo**: ID of image uploaded to GO as logo (optional)
-* **_thumbnail_id**: ID of image uploaded to GO as logo (optional)
+Event meta:
+
+Publication meta:
+* **_content_field_8**: ISBN/ISSN nr.
+
+**Social meta**
+* **_content_field_25** _(array website url)_: Contact Facebook (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Facebook')
+* **_content_field_28** _(array website url)_: Contact Google+ (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Google+')
+* **_content_field_26** _(array website url)_: Contact Twitter (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Twitter')
+* **_content_field_27** _(array website url)_: Contact LinkedIn (**serialized data**: 'url' => 'http://example.org', 'text' => 'My LinkedIn')
+* **_content_field_29** _(array website url)_: Contact Instagram (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Instagram')
+* **_content_field_30** _(array website url)_: Contact Skype (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Skype')
+* **_content_field_31** _(array website url)_: Contact YouTube (**serialized data**: 'url' => 'http://example.org', 'text' => 'My YouTube')
+* **_content_field_32** _(array website url)_: Contact Vimeo (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Vimeo')
+* **_content_field_34** _(array website url)_: Contact custom video link (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Video')
+
+**Media meta:**
+* **_attached_image** _(integer number)_: ID of image uploaded to GO (optional)
+* **_attached_image_as_logo** _(integer number)_: ID of image uploaded to GO as logo (optional)
+* **_thumbnail_id** _(integer number)_: ID of image uploaded to GO as logo (optional)
 
 ## Read (GET wp-json/wp/v2/go/id)
 * **id**: Unique identifier for the object.
