@@ -12,7 +12,7 @@ _The listed fields af both WP-required and required by GO itself._
 * **excerpt** _(textare string)_: The excerpt for the object.
 * **featured_media** _(integer number)_: The ID of the featured media for the object.
 * **comment_status** _(text string)_: Whether or not comments are open on the object. One of: _"open", "closed"_
-* **go-categories** _(array integer number)_: The term ID's array assigned to the object in the category taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc). **(REQUIRED)**
+* **go-categories** _(array integer number)_: The term ID's array assigned to the object in the category taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc). **(required)**
 * **go-tags** _(array integer number)_: The term ID's array assigned to the object in the tag taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
 * **go-locations** _(array integer number)_: The term ID's array assigned to the object in the location taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
 
@@ -32,9 +32,19 @@ _The listed fields af both WP-required and required by GO itself._
 * **_content_field_35** _(website url)_: Other contact website (**serialized data**: 'url' => 'http://example.org', 'text' => 'My website')
 
 Event meta:
+* **_content_field_13** _(Date-Time)_: Start date
+* **_content_field_24** _(Date-Time)_: End date
+* **_content_field_33** _(text string)_: Time
+* **_content_field_22** _(textarea string)_: Organizers
+* **_content_field_36**  _(text string)_: Pricce
 
 Publication meta:
-* **_content_field_8**: ISBN/ISSN nr.
+* **_content_field_14** _(text string)_: ISBN/ISSN nr.
+* **_content_field_16** _(text string)_: Author of publication
+* **_content_field_15** _(text string)_: Language
+* **_content_field_17** _(text string)_: Publisher
+* **_content_field_18** _(text string)_: Publish year
+
 
 **Social meta**
 * **_content_field_25** _(array website url)_: Contact Facebook (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Facebook')
