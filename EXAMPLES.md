@@ -12,7 +12,7 @@ $(document).ready(function(){
 
     var auth = {
         user: "valid user/email",
-        pass: "valid API"
+        pass: "valid API key"
     }
 
     var website = {
