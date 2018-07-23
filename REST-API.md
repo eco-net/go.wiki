@@ -34,8 +34,6 @@ _The listed fields af both WP-required and required by GO itself._
 * **_content_field_28**: Contact Google+ (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Google+')
 * **_content_field_26**: Contact Twitter (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Twitter')
 * **_content_field_27**: Contact LinkedIn (**serialized data**: 'url' => 'http://example.org', 'text' => 'My LinkedIn')
-* **_content_field_28**: Contact Google+ (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Google+')
-* **_content_field_29**: Contact Instagram (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Instagram')
 * **_content_field_29**: Contact Instagram (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Instagram')
 * **_content_field_30**: Contact Skype (**serialized data**: 'url' => 'http://example.org', 'text' => 'My Skype')
 * **_content_field_31**: Contact YouTube (**serialized data**: 'url' => 'http://example.org', 'text' => 'My YouTube')
