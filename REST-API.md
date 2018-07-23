@@ -12,9 +12,9 @@ _The listed fields af both WP-required and required by GO itself._
 * **excerpt**: The excerpt for the object.
 * **featured_media**: The ID of the featured media for the object.
 * **comment_status**: Whether or not comments are open on the object. One of: open, closed
-* **go-categories**: The term ID's assigned to the object in the category taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc). **(REQUIRED)**
-* **go-tags**: The term ID's assigned to the object in the tag taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
-* **go-locations**: The term ID assigned to the object in the location taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
+* **go-categories**: The term ID's array assigned to the object in the category taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc). **(REQUIRED)**
+* **go-tags**: The term ID's array assigned to the object in the tag taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
+* **go-locations**: The term ID's array assigned to the object in the location taxonomy, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
 
 **Meta fields:**
 * **_listings_level**: ID of GO section, [see taxonomies](https://github.com/eco-net/go/wiki/REST-API#taxonomies-categories-tags-etc).
