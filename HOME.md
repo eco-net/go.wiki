@@ -1,4 +1,4 @@
-## Welcome to the GO Developer API documentation!
+### Welcome to the GO Developer API documentation!
 
 Thank you for taking interest in developing with GO!
 
