@@ -2,10 +2,10 @@
 
 When you have setup your API key, you need to know the different fields required to CRUD data to and from GO. 
 
-_The listed fields af both WP-required and required by GO itself._
+_The listed fields af both WP-required and required by GO itself. Unless they are "required", all fields ar optional._
 
 ## Create (POST wp-json/wp/v2/go)
-* **status** _(text string)_: A named status for the object **(required)**. One of: _"publish", "future", "draft", "pending", "private"_
+* **status** _(text string)_: A named status for the object. One of: _"publish", "future", "draft", "pending", "private"_ **(Default is "pending")**
 * **title** _(text string)_: The title for the object **(required)**.
 * **content** _(textarea string)_: The content for the object **(required)**.
 * **author** _(integer number)_: The ID for the author of the object **(if no ID i given, auth is used instead)**.
