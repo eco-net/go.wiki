@@ -80,7 +80,7 @@ Use the following taxonomies when creating new content on GO. The ID is required
 
 **NB: To show more results, use the parameter "?per_page=1" etc.**
 
-### Levels  (section 1-6)
+### Sections  (level 1-6)
 * **1:** The Green Pages (DGS)
 * **2:** The Green Library (DGB)
 * **3:** Eco-calender (OK)
