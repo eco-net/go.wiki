@@ -85,7 +85,7 @@ Use the following taxonomies when creating new content on GO. The ID is required
 * 2: The Green Library (DGB)
 * 3: Eco-calender (ok)
 * 4: The Green Archive (dga)
-* 6: The Green Poster (dgo)
+* 6: The Green Bulletin board (dgo)
 ### Categories (GET wp-json/wp/v2/go-categories)
 
 [https://grontoverblik.dk/wp-json/wp/v2/go-categories](https://grontoverblik.dk/wp-json/wp/v2/go-categories)
@@ -97,6 +97,15 @@ Use the following taxonomies when creating new content on GO. The ID is required
 * 610: The Green Bulletin board
 
 ### Tags  (GET wp-json/wp/v2/go-tags)
+
 [https://grontoverblik.dk/wp-json/wp/v2/go-tags](https://grontoverblik.dk/wp-json/wp/v2/go-tags)
+
 ### Locations  (GET wp-json/wp/v2/go-locations)
 [https://grontoverblik.dk/wp-json/wp/v2/go-locations](https://grontoverblik.dk/wp-json/wp/v2/go-locations)
+
+**Main location ID's:**
+* 234: The capital (Hovedstaden)
+* 268: Zealand (Sjælland)
+* 266: Midtjylland
+* 267: Nordjylland
+* 265: South Denmark (Syddanmark)
