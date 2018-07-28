@@ -87,7 +87,15 @@ Use the following taxonomies when creating new content on GO. The ID is required
 * 4: The Green Archive (dga)
 * 6: The Green Poster (dgo)
 ### Categories (GET wp-json/wp/v2/go-categories)
+
 [https://grontoverblik.dk/wp-json/wp/v2/go-categories](https://grontoverblik.dk/wp-json/wp/v2/go-categories)
+
+**Main categories ID's:**
+* 454: The Green Pages
+* 455: The Green Library
+* 456: Eco-calender
+* 610: The Green Bulletin board
+
 ### Tags  (GET wp-json/wp/v2/go-tags)
 [https://grontoverblik.dk/wp-json/wp/v2/go-tags](https://grontoverblik.dk/wp-json/wp/v2/go-tags)
 ### Locations  (GET wp-json/wp/v2/go-locations)
