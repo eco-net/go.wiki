@@ -1,4 +1,4 @@
-# SETUP
+## SETUP
 With API keys you are able to authenticate a user without providing that user’s password directly, instead you will use a base64 encoded string of their username and a new API key. Therefore, you need a user on GO with the required permissions to create content.
 
 ### CREATING A NEW API KEY
