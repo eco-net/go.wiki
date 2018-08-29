@@ -2,7 +2,7 @@
 
 The following examples use different methods using th GO API. JavaScript/jQuery is by far the easiet way of manipulating data with the API.
 
-### JavaScript + jQuery CRUD
+## JavaScript + jQuery CRUD
 <pre>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
 <script>
