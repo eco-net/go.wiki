@@ -3,7 +3,7 @@ With API keys you are able to authenticate a user without providing that user’
 
 ### CREATING A NEW API KEY
 
-1. Create an user on our [website here](https://grontoverblik.dk/ny-bruger/), if you don't have one already. This will provide you with a username and password.
+1. Create an user on our [website here](https://grontoverblik.dk/konto/), if you don't have one already. This will provide you with a username and password.
 
 2. Make a request on our website, and we will provide you with an API key. Contact us here [API KEY REQUEST](https://grontoverblik.dk/kontakt/). Use the requested API key you recieve from us in your application.
 
